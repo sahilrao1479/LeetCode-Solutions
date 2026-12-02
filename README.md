@@ -42,6 +42,7 @@ My Java solutions to LeetCode problems.
 | [0724-find-pivot-index](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/0724-find-pivot-index) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [1029-two-city-scheduling](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1029-two-city-scheduling) |
+| [1202-smallest-string-with-swaps](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -77,6 +78,7 @@ My Java solutions to LeetCode problems.
 | [0268-missing-number](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0457-circular-array-loop](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/0457-circular-array-loop) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
+| [1202-smallest-string-with-swaps](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -126,6 +128,7 @@ My Java solutions to LeetCode problems.
 | [0199-binary-tree-right-side-view](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0547-number-of-provinces](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/0590-n-ary-tree-postorder-traversal) |
+| [1202-smallest-string-with-swaps](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Binary Tree
 |  |
 | ------- |
@@ -191,6 +194,7 @@ My Java solutions to LeetCode problems.
 | [0199-binary-tree-right-side-view](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0322-coin-change](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
+| [1202-smallest-string-with-swaps](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -213,6 +217,7 @@ My Java solutions to LeetCode problems.
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+| [1202-smallest-string-with-swaps](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1392-longest-happy-prefix](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1392-longest-happy-prefix) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -261,6 +266,7 @@ My Java solutions to LeetCode problems.
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0646-maximum-length-of-pair-chain](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/0646-maximum-length-of-pair-chain) |
 | [1029-two-city-scheduling](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1029-two-city-scheduling) |
+| [1202-smallest-string-with-swaps](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -285,6 +291,7 @@ My Java solutions to LeetCode problems.
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
+| [1202-smallest-string-with-swaps](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Graph Theory
 |  |
 | ------- |
