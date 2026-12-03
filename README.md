@@ -129,6 +129,7 @@ My Java solutions to LeetCode problems.
 | [0547-number-of-provinces](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [1202-smallest-string-with-swaps](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Binary Tree
 |  |
 | ------- |
@@ -195,6 +196,7 @@ My Java solutions to LeetCode problems.
 | [0322-coin-change](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
 | [1202-smallest-string-with-swaps](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -296,6 +298,7 @@ My Java solutions to LeetCode problems.
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Stack
 |  |
 | ------- |
@@ -538,4 +541,12 @@ My Java solutions to LeetCode problems.
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
