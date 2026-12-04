@@ -186,6 +186,7 @@ My Java solutions to LeetCode problems.
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -224,6 +225,7 @@ My Java solutions to LeetCode problems.
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## String Matching
 |  |
 | ------- |
