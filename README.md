@@ -60,6 +60,7 @@ My Java solutions to LeetCode problems.
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -103,6 +104,7 @@ My Java solutions to LeetCode problems.
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3693-climbing-stairs-ii) |
@@ -417,6 +419,7 @@ My Java solutions to LeetCode problems.
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3364-minimum-positive-sum-subarray) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -580,4 +583,8 @@ My Java solutions to LeetCode problems.
 |  |
 | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
