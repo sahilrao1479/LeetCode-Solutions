@@ -70,6 +70,7 @@ My Java solutions to LeetCode problems.
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -93,6 +94,7 @@ My Java solutions to LeetCode problems.
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3842-toggle-light-bulbs](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -305,6 +307,7 @@ My Java solutions to LeetCode problems.
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3842-toggle-light-bulbs](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Heap (Priority Queue)
 |  |
@@ -403,6 +406,7 @@ My Java solutions to LeetCode problems.
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Number Theory
 |  |
