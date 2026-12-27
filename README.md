@@ -253,6 +253,7 @@ My Java solutions to LeetCode problems.
 | [2301-match-substring-after-replacement](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
@@ -288,6 +289,7 @@ My Java solutions to LeetCode problems.
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3870-count-commas-in-range](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -408,6 +410,7 @@ My Java solutions to LeetCode problems.
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
