@@ -74,6 +74,7 @@ My Java solutions to LeetCode problems.
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -439,6 +440,7 @@ My Java solutions to LeetCode problems.
 | [2256-minimum-average-difference](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sahilrao1479/LeetCode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search Tree
 |  |
 | ------- |
